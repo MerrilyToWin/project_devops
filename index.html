@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merwin | Portfolio</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #171a21;
+    --accent: #6ee7b7;
+    --text: #e6e6e6;
+    --muted: #9aa0a6;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    padding: 80px 20px 40px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+  }
+  header p {
+    color: var(--muted);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  nav {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 16px;
+    border-bottom: 1px solid #2a2e37;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 10;
+  }
+  nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+  nav a:hover { color: var(--accent); }
+  section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 20px;
+  }
+  section h2 {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+    border-left: 4px solid var(--accent);
+    padding-left: 12px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--card);
+    border-radius: 10px;
+    padding: 20px;
+    border: 1px solid #262b34;
+  }
+  .card h3 {
+    margin-top: 0;
+    color: var(--accent);
+    font-size: 1.1rem;
+  }
+  .card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 0;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tag {
+    background: #1f2530;
+    color: var(--accent);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+  }
+  footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid #2a2e37;
+  }
+  footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Merwin</h1>
+  <p>Builder & founder — Python full-stack development, DevSecOps, and IoT. Turning ideas into products.</p>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    Final-year B.Tech Information Technology student, technical trainer, and founder
+    of multiple ventures spanning AI SaaS, digital marketing, and fitness. I build
+    across software, hardware, and IoT, with a focus on shipping real products.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>MaxDM.ai</h3>
+      <p>AI-powered Instagram DM automation SaaS.</p>
+    </div>
+    <div class="card">
+      <h3>MaxDM Marketing Solutions</h3>
+      <p>Full-service digital marketing agency — lead gen, outreach, and growth for local businesses.</p>
+    </div>
+    <div class="card">
+      <h3>MaxEra</h3>
+      <p>Fitness brand built alongside the tech ventures.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="tags">
+    <span class="tag">Python Full-Stack</span>
+    <span class="tag">DevSecOps</span>
+    <span class="tag">Network Engineering</span>
+    <span class="tag">Post-Quantum Cryptography</span>
+    <span class="tag">UI/UX Design</span>
+    <span class="tag">Hardware / IoT</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Want to collaborate or just say hi? Reach out below.</p>
+  <p><a href="mailto:you@example.com" style="color:var(--accent);">you@example.com</a></p>
+</section>
+
+<footer>
+  &copy; 2026 Merwin. Built with care.
+</footer>
+
+</body>
+</html>
